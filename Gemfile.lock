@@ -224,7 +224,7 @@ GEM
       prism (>= 1.7)
       racc
     ruby-progressbar (1.13.0)
-    rubyzip (3.7.0)
+    rubyzip (3.7.1)
     rushover (0.3.0)
       json
       rest-client
