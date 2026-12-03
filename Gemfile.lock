@@ -96,10 +96,10 @@ GEM
     matrix (0.4.3)
     maxmind-db (1.5.0)
     method_source (1.1.0)
-    mime-types (3.7.0)
+    mime-types (3.7.1)
       logger
       mime-types-data (~> 3.2025, >= 3.2025.0507)
-    mime-types-data (3.2025.0902)
+    mime-types-data (3.2026.1129)
     mini_mime (1.1.5)
     minitest (6.1.0)
       drb (~> 2.0)
