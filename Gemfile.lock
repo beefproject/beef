@@ -191,7 +191,7 @@ GEM
       http-cookie (>= 1.0.2, < 2.0)
       mime-types (>= 1.16, < 4.0)
       netrc (~> 0.8)
-    rexml (3.4.4)
+    rexml (3.4.8)
     rqrcode_core (1.2.0)
     rr (3.1.2)
     rspec (3.13.2)
@@ -296,7 +296,7 @@ GEM
     websocket-client-simple (0.6.1)
       event_emitter
       websocket
-    xmlrpc (0.3.5)
+    xmlrpc (0.3.6)
       rexml
       webrick
     xpath (3.2.0)
@@ -355,7 +355,7 @@ DEPENDENCIES
   thin (~> 2.0)
   uglifier (~> 4.2)
   websocket-client-simple (~> 0.6.1)
-  xmlrpc (~> 0.3.5)
+  xmlrpc (~> 0.3.6)
 
 BUNDLED WITH
    2.7.2
