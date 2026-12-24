@@ -224,7 +224,7 @@ GEM
       prism (>= 1.7)
       racc
     ruby-progressbar (1.13.0)
-    rubyzip (3.7.0)
+    rubyzip (3.8.0)
     rushover (0.3.0)
       json
       rest-client
@@ -343,7 +343,7 @@ DEPENDENCIES
   rest-client (~> 2.1.0)
   rspec (~> 3.13)
   rubocop (~> 1.93.0)
-  rubyzip (~> 3.7)
+  rubyzip (~> 3.8)
   rushover (~> 0.3.0)
   selenium-webdriver (~> 4.54)
   simplecov (~> 1.3)
