@@ -23,7 +23,7 @@ gem 'espeak-ruby', '~> 1.1.0' # Text-to-Voice
 gem 'rake', '~> 13.4'
 gem 'activerecord', '~> 8.1'
 gem 'otr-activerecord', '~> 2.6.0'
-gem 'sqlite3', '~> 2.10'
+gem 'sqlite3', '~> 2.11'
 gem 'rubocop', '~> 1.93.0', require: false
 
 # Geolocation support
