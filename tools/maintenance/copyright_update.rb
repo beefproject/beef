@@ -36,7 +36,7 @@ end
 # Captures the prefix so we can replace only the year part if needed, 
 # or better yet, replace the whole match but preserve the "Copyright (c)" part.
 copyright_pattern = /((?:Copyright \(c\) |\(C\) )2006-)20\d{2}/
-new_year = '2026'
+new_year = '2027'
 
 Dir.glob("../../**/*.{rb,js,yaml,html,md,txt,css,c,nasm,java,php,as}").each do |file|
   next if File.basename(file) == 'copyright_update.rb'
